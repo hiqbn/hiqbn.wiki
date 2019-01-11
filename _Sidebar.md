@@ -5,7 +5,7 @@
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
   * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
-  * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
+  * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
