@@ -9,7 +9,7 @@
   * [How To Join HiQBN](https://github.com/hiqbn/hiqbn/wiki/How-To-Join-HiQBN)
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
-  * [What Does HiQBN Do?](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do?)
+  * [What-Does-HiQBN-Do](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do)
   * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN?)
   * [Why Partner with HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Partner-with-HiQBN?)
 
