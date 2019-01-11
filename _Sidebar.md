@@ -1,11 +1,13 @@
  * [Home](https://github.com/hiqbn/hiqbn/wiki/Home)
   * [Alliance](https://github.com/hiqbn/hiqbn/wiki/Alliance)
+  * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
+  * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
-  * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
-  * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
+
+
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [Why Partner with HiQBN](https://github.com/hiqbn/hiqbn/wiki/Why-Partner-with-HiQBN)
   * [What Does HiQBN Do?](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do?)
