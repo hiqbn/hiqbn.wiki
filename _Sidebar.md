@@ -6,7 +6,7 @@
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
-
+  * [Commitment](https://github.com/hiqbn/hiqbn/wiki/Commitment)
 
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [Why Partner with HiQBN](https://github.com/hiqbn/hiqbn/wiki/Why-Partner-with-HiQBN)
