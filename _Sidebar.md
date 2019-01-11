@@ -1,7 +1,7 @@
  * [Home](https://github.com/hiqbn/hiqbn/wiki/Home)
   * [Alliance](https://github.com/hiqbn/hiqbn/wiki/Alliance)
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
-  * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
+  * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN Mission)
   * 
 
 
