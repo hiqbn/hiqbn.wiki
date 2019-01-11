@@ -1,4 +1,4 @@
-High IQ Business Network - BNI inspired. Admins or committee members for upcoming website wanted. We will be a for-profit org.
+HiQBN - BNI inspired. Admins or committee members for upcoming website wanted. We will be a for-profit org.
 
 Free membership. Paid member enjoy access to exclusive content.
 
