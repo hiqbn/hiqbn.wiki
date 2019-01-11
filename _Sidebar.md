@@ -2,7 +2,7 @@
   * [Alliance](https://github.com/hiqbn/hiqbn/wiki/Alliance)
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
-  * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
+  * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
