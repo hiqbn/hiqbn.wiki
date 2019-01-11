@@ -8,7 +8,7 @@
   * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [Why Partner with HiQBN](https://github.com/hiqbn/hiqbn/wiki/Why-Partner-with-HiQBN)
-  * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
+  * [What Does HiQBN Do?](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do?)
 
 
 
