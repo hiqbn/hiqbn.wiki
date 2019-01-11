@@ -1,4 +1,4 @@
- * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+ * [Home](https://github.com/hiqbn/hiqbn/wiki/Home)
   * [Value](https://github.com/adriantanasa/github-wiki-sidebar/wiki/value)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
