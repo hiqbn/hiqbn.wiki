@@ -1,10 +1,6 @@
 To use this as a base for all future work.
 
-
-
-To use this as a base for all future work.
-
-
+Visit https://t.me/hiqbn on telegram every Saturday to discuss the direction of HiQBN
 
 
 The work for this feature and the discussion around the spec is tracked here:
