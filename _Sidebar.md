@@ -6,7 +6,7 @@
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
   * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
   * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
-  * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
+  * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
   * [Mission](https://github.com/hiqbn/hiqbn/wiki/Mission)
 
