@@ -1,0 +1,2 @@
+Why Should I Join HiQBN?
+There are many intelligent reasons to join HiQBN. Whether you actively attend HiQBN meetings or simply relish the intellectual stimulation that membership promotes, you'll find the benefits of HiQBN membership to be numerous indeed. Instead, our members enjoy unparalleled business growth. 
