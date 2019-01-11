@@ -1,0 +1,1 @@
+HiQBN is built on a set of guiding principles which form the foundation on which members interact, conduct themselves and fulfill their goals. At HiQBN, we're Changing the Way the World does Business.
