@@ -1,0 +1,1 @@
+Through weekly meetings and exclusive resources, BNI helps you build a strong network that fuels professional growth.
