@@ -11,6 +11,9 @@
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [What-Does-HiQBN-Do?](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do?)
+  * [What is International Business?](https://github.com/hiqbn/hiqbn/wiki/What-is-International-Business?)
+  * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN?)
+  * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN?)
   * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN?)
   * [Why Partner with HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Partner-with-HiQBN?)
 
