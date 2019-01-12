@@ -14,3 +14,6 @@ We currently have 3 tiers of membership
 3. HiQBN Members (Quotients of 1/1000)
 4. HiQBN "General" Member Quotients of 135 (1 in 50, Mensa members)
 5. HiQBN Open Members (public)
+
+
+email admin@hiqbn.com for membership or join t.me/hiqbn for discussion
