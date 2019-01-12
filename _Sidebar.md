@@ -1,4 +1,4 @@
-** [Home](https://github.com/hiqbn/hiqbn/wiki/Home)**
+**[Home](https://github.com/hiqbn/hiqbn/wiki/Home)**
   * [Alliance](https://github.com/hiqbn/hiqbn/wiki/Alliance)
   * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
   * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
