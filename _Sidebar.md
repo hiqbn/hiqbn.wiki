@@ -7,7 +7,9 @@
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
-  * [How To Join HiQBN](https://github.com/hiqbn/hiqbn/wiki/How-To-Join-HiQBN)
+
+**[How To Join HiQBN](https://github.com/hiqbn/hiqbn/wiki/How-To-Join-HiQBN)**
+
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [Our Culture](https://github.com/hiqbn/hiqbn/wiki/Our-Culture)
