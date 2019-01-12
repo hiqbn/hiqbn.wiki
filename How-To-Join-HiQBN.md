@@ -9,7 +9,7 @@ etc
 Anyone above quotients of 160 (sd 15) in any field is automatically qualified for nominee positions in higher positions within HiQBN Board Committee.
 
 We currently have 5 tiers of membership level
-1. HiQBN Board Committee (Only available to quotients of 160 and above only, 1 in 30,000)
+1. HiQBN Board Committee (Only available to quotients of 160 and above, 1 in 30,000)
 2. HiQBN Pro Members (Quotients of 152 and above, 1 in 3500)
 3. HiQBN Members (Quotients of 1/1000)
 4. HiQBN "General" Member Quotients of 135 (1 in 50, Mensa members)
