@@ -6,6 +6,7 @@
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
+
 <b>[How To Join HiQBN](https://github.com/hiqbn/hiqbn/wiki/How-To-Join-HiQBN)</b>
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
