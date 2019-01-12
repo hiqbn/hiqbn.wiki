@@ -16,4 +16,4 @@ We currently have 3 tiers of membership
 5. HiQBN Open Members (public)
 
 
-email admin@hiqbn.com for membership or join t.me/hiqbn for discussion
+email admin@hiqbn.com for membership or join https://t.me/hiqbn for discussion
