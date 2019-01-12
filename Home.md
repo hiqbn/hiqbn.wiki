@@ -19,6 +19,7 @@ Will also implement a crm for all. @hiqbn.com is available for committee members
 Todo :
 1. Our logo is currently being done.
 2. This wiki repository
+3. CRM
 
 Reward For Early Pioneers into our Group : 
 1. Franchise opportunities for country-state globally.
