@@ -1,0 +1,1 @@
+HiQBN takes no stand on politics, religion or social issues. HiQBN has members from so many different countries and cultures with differing points of view, that for HiQBN to espouse a particular point of view would go against its role as a forum for all points of view. Of course, individual HiQBN members often have strong opinions and several of them.
