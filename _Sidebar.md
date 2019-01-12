@@ -3,6 +3,7 @@
   * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
   * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
   * [Commitment](https://github.com/hiqbn/hiqbn/wiki/Commitment)
+
 **[Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)**
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
