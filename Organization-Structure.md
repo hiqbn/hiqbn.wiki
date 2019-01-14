@@ -13,3 +13,7 @@
  ----------      ----------      --------      --------
 |  ccache  |    |  bucket  |    |  item  |    |  DATA  |
  ----------      ----------      --------      --------
+
+if cache.Get("somekey") != nil {
+  value = cache.Get("somekey")
+}
