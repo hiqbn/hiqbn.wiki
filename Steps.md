@@ -18,4 +18,4 @@ Referrals and business are great, but at HiQBN you’ll develop long-lasting rel
 <strong>Step 4:</strong>
 
 Give Referrals. Get Referrals
-It’s simple, Givers Gain®. That’s all there is to it. Once you’ve joined, the giving and receiving begins and you’ll start to see your business grow.
+It’s simple, Givers Gain. That’s all there is to it. Once you’ve joined, the giving and receiving begins and you’ll start to see your business grow.
