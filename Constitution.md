@@ -6,11 +6,11 @@ Our storyline is connecting intelligent people with an innate drive to create va
 
 We are a new group & open to positive suggestions / feedback
 
-<strong>Mission:<strong/>
+<strong>Mission:</strong>
 To create an environment whereby people can be productive in maximizing value creation.
 
-<strong>Vision:<strong/>
-The establishment of an agency proficient in creating maximum abundance and efficiency.*
+<strong>Vision:</strong>
+The establishment of an agency proficient in creating maximum abundance and efficiency.
 
 <strong>Membership requirement:</strong>
 1. Reputable high iq (98 percentile) society members
