@@ -1,3 +1,5 @@
+Our network includes like-minded companies focused on developing mutually beneficial relationships that lead to more business.
+
 HiQBN is looking for companies interested in becoming National and Global Strategic Partners. For inclusion in our HiQBN Member Benefit Program, our carefully selected partners must be able add tangible value to our Members while delivering exceptional brand promise consistent with the philosophy of HiQBN. Sponsorship at HiQBN is also a unique opportunity for direct exposure to your target audience and is part of our Strategic Partner program.
 
 
