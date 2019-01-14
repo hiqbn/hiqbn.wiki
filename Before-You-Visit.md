@@ -1,4 +1,4 @@
-To help you get the most out of your first HiQBN meeting, here are some things to know before you go.
+Your Guide to HiQBN event meetings.
 
 <strong>1. Be Prepared</strong>
 
