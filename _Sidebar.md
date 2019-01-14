@@ -18,7 +18,7 @@
   * [Opportunities](https://github.com/hiqbn/hiqbn/wiki/Opportunities)
   * [What Does HiQBN Do?](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do?)
   * [What is International Business?](https://github.com/hiqbn/hiqbn/wiki/What-is-International-Business%3F)
-  * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN?)
+  * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN%3F)
   * [What opinions does HiQBN have?](https://github.com/hiqbn/hiqbn/wiki/What-opinions-does-HiQBN-have?)
   * [What are HiQBN's goals?](https://github.com/hiqbn/hiqbn/wiki/What-are-HiQBN's-goals?)
   * [Why Partner with HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Partner-with-HiQBN%3F)
