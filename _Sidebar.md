@@ -2,7 +2,7 @@
   * [Alliance](https://github.com/hiqbn/hiqbn/wiki/Alliance)
   * [Before You Visit](https://github.com/hiqbn/hiqbn/wiki/Before-You-Visit)
   * [Benefits of HiQBN](https://github.com/hiqbn/hiqbn/wiki/Benefits-of-HiQBN)
-  * [Can HiQBN Help My Community?](https://github.com/hiqbn/hiqbn/wiki/Can-HiQBN-Help-My-Community?)
+  * [Can HiQBN Help My Community?](https://github.com/hiqbn/hiqbn/wiki/Can-HiQBN-Help-My-Community%3F)
   * [Commitment](https://github.com/hiqbn/hiqbn/wiki/Commitment)
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
