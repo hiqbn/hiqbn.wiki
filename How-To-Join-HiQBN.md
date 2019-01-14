@@ -30,4 +30,6 @@ Acceptable membership requirement includes:
 2. Mensa IQ test results
 3. GMAT
 
+Our membership is US$100 first entry verification and US$30/year thereafter.
+
 email admin@hiqbn.com for membership or join https://t.me/hiqbn for discussion
