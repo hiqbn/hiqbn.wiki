@@ -6,7 +6,7 @@
   * [Commitment](https://github.com/hiqbn/hiqbn/wiki/Commitment)
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
-  * [HiQBN Mission](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Mission)
+  * [Mission & Vision](https://github.com/hiqbn/hiqbn/wiki/Mission-&-Vision)
   * [Our Goal](https://github.com/hiqbn/hiqbn/wiki/Our-Goal)
   * [Our Strength](https://github.com/hiqbn/hiqbn/wiki/Our-Strength)
 
