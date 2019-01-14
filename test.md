@@ -1,41 +1,35 @@
-export class AppComponent {
-    topEmployee: IEmployee = {
-        name: 'Janis Martin',
-        designation: 'CEO',
-        subordinates: [
-            {
-                name: 'Matthew Wikes',
-                designation: 'VP',
-                subordinates: [
-                    {
-                        name: 'Tina Landry',
-                        designation: 'Budget Analyst',
-                        subordinates: []
-                    }
+<html>
+  <head>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script type="text/javascript">
+      google.charts.load('current', {packages:["orgchart"]});
+      google.charts.setOnLoadCallback(drawChart);
 
-                ]
-            },
-            {
-                name: 'Patricia Lyons',
-                designation: 'VP',
-                subordinates: [
-                    {
-                        name: 'Dylan Wilson',
-                        designation: 'Web Manager',
-                        subordinates: []
-                    },
-                    {
-                        name: 'Deb Curtis',
-                        designation: 'Art Director',
-                        subordinates: []
-                    }
-                ]
-            },
-            {
-                name: 'Larry Phung',
-                designation: 'VP',
-                subordinates: []
-            }
-        ]
-    };
-}
+      function drawChart() {
+        var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Name');
+        data.addColumn('string', 'Manager');
+        data.addColumn('string', 'ToolTip');
+
+        // For each orgchart box, provide the name, manager, and tooltip to show.
+        data.addRows([
+          [{v:'Mike', f:'Mike<div style="color:red; font-style:italic">President</div>'},
+           '', 'The President'],
+          [{v:'Jim', f:'Jim<div style="color:red; font-style:italic">Vice President</div>'},
+           'Mike', 'VP'],
+          ['Alice', 'Mike', ''],
+          ['Bob', 'Jim', 'Bob Sponge'],
+          ['Carol', 'Bob', '']
+        ]);
+
+        // Create the chart.
+        var chart = new google.visualization.OrgChart(document.getElementById('chart_div'));
+        // Draw the chart, setting the allowHtml option to true for the tooltips.
+        chart.draw(data, {allowHtml:true});
+      }
+   </script>
+    </head>
+  <body>
+    <div id="chart_div"></div>
+  </body>
+</html>
