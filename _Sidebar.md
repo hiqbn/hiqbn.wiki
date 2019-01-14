@@ -13,6 +13,8 @@
 
 **[How To Join HiQBN](https://github.com/hiqbn/hiqbn/wiki/How-To-Join-HiQBN)**
 
+**[HiQBN Code Of Ethics](https://github.com/hiqbn/hiqbn/wiki/HiQBN-Code-Of-Ethics)**
+
   * [Steps](https://github.com/hiqbn/hiqbn/wiki/Steps)
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [Our Culture](https://github.com/hiqbn/hiqbn/wiki/Our-Culture)
