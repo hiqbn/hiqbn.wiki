@@ -23,4 +23,4 @@ Will also implement a crm for all. @hiqbn.com is available for committee members
 
 <strong>Reward For Early Pioneers into our Group : </strong>
 1. Franchise opportunities for country-state globally.
-2. Motivation / inspiration / driver for all high iQ people.
+2. Motivation / inspiration / driver for all high IQ people.
