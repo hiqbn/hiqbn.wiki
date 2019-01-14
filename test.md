@@ -1,18 +1,8 @@
-.oc-border {
-	border: 1px solid green;
-}
-
-.oc-background {
-	background-color: limegreen;
-}
-
-.oc-name {
-	font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
-	white-space: nowrap;
-}
-
-.oc-designation {
-	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-	font-style: italic;
-	white-space: nowrap;
-}
+ ----------      ----------      --------      --------
+|  ccache  | -> |  bucket  | -> |  item  | -> |  DATA  |
+ ----------      ----------      --------      --------
+                                     ^
+                                     |
+                                  ------- 
+                                 |  var  |
+                                  -------
