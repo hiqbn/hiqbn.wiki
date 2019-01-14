@@ -16,11 +16,11 @@ Will also implement a crm for all. @hiqbn.com is available for committee members
 4. President + Vice-President for "Founders Chapter" (like BNI)
 5. Leadership Team members (x6)
 
-Todo :
+<strong>Todo :</strong>
 1. Our logo is currently being done.
 2. This wiki repository
 3. CRM
 
-Reward For Early Pioneers into our Group : 
+<strong>Reward For Early Pioneers into our Group : </strong>
 1. Franchise opportunities for country-state globally.
-2. Motivation / inspiration / driver for all high Q people.
+2. Motivation / inspiration / driver for all high iQ people.
