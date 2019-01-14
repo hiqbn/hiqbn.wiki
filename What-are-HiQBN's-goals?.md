@@ -1,5 +1,4 @@
-<strong>HiQBN has three stated purposes:</strong>
+<strong>HiQBN has the following goals:</strong>
 
-1. To identify and foster human intelligence for the benefit of humanity.
-2. To encourage research in the nature, characteristics and uses of intelligence.
-3. To promote stimulating intellectual and social opportunities for its members.
+1. To create and cultivate an environment for creative and innovative output.
+2. To benefit mankind with our collective intelligence and to serve areas otherwise not possible.
