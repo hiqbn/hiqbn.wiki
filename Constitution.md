@@ -1,4 +1,4 @@
-HiQBN - BNI inspired. Admins or committee members for upcoming website wanted. We will be a for-profit org.
+<strong>HiQBN </strong>- BNI inspired. Admins or committee members for upcoming website wanted. We will be a for-profit org.
 
 Free membership. Paid member enjoy access to exclusive content.
 
@@ -6,13 +6,13 @@ Our storyline is connecting intelligent people with an innate drive to create va
 
 We are a new group & open to positive suggestions / feedback
 
-Mission:
+<strong>Mission:<strong/>
 To create an environment whereby people can be productive in maximizing value creation.
 
-Vision:
+<strong>Vision:<strong/>
 The establishment of an agency proficient in creating maximum abundance and efficiency.*
 
-Membership requirement:
+<strong>Membership requirement:</strong>
 1. Reputable high iq (98 percentile) society members
 2. High net worth individuals (top 2%)
 3. Nobel laureates (or renown prize winners)
@@ -28,7 +28,7 @@ Limited to max of 2 referrals per IQ-160**-&-above member only.
 
 ===
 
-To Do:
+<strong>To Do:</strong>
 0. Wiki-forum & enewsletter, continually improving the foundation & constitution. (flexible within reasons)
 preview at http://highiqbusinessnetwork.com, under construction
 
@@ -46,7 +46,7 @@ preview at http://highiqbusinessnetwork.com, under construction
 
 ===
 
-Rules & Regulations:
+<strong>Rules & Regulations:</strong>
 1. Business related topics only. Tone down on the politics if possible
 
 2. May freely advertise yourself, company, products/services (max. twice/week)
