@@ -15,19 +15,3 @@
  ----------      ----------      --------      --------
 
 
-├── css
-│   ├── anychart.less
-│   ...
-├── dist
-│   ├── json-schema.json
-│   ├── xml-schema.xsd
-│       ...
-├── src
-│   ├── charts
-│   ├── core
-│   ├── modules
-│   ├── themes
-│       ...
-│   README.md
-│   LICENSE
-│   ...
