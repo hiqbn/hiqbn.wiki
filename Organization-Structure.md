@@ -14,5 +14,4 @@
 |  ccache  |    |  bucket  |    |  item  |    |  DATA  |
  ----------      ----------      --------      --------
 
-cd structural_sparsity
-addpath(genpath(pwd));
+run_small_set
