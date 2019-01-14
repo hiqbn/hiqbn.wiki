@@ -17,6 +17,7 @@
   * [Our Core Values](https://github.com/hiqbn/hiqbn/wiki/Our-Core-Values)
   * [Our Culture](https://github.com/hiqbn/hiqbn/wiki/Our-Culture)
   * [Opportunities](https://github.com/hiqbn/hiqbn/wiki/Opportunities)
+  * [Organization Structure](https://github.com/hiqbn/hiqbn/wiki/Organization-Structure)
   * [What Does HiQBN Do?](https://github.com/hiqbn/hiqbn/wiki/What-Does-HiQBN-Do%3F)
   * [What is International Business?](https://github.com/hiqbn/hiqbn/wiki/What-is-International-Business%3F)
   * [Why Join HiQBN?](https://github.com/hiqbn/hiqbn/wiki/Why-Join-HiQBN%3F)
