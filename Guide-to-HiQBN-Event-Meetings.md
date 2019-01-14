@@ -1,12 +1,10 @@
-Your Guide to HiQBN event meetings.
-
 <strong>1. Be Prepared</strong>
 
-Visit a chapter prepared to talk about your business. Members are interested in getting to know how connections with visitors can be mutually beneficial. Also, don’t forget to bring your business cards.
+Prepare yourself to talk about yourself to give a brief introduction of who you are and what you do within 20 seconds.
 
 <strong>2. Meetings</strong>
 
-Meetings are high energy and run according to a structured agenda. Arrive on time always so you don’t miss out on any opportunities for networking.
+Arrive on time so as not to miss out on opportunities.
 
 <strong>3. You're the Expert</strong>
 
