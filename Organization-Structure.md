@@ -15,14 +15,26 @@
  ----------      ----------      --------      --------
 
 
-
-wordpress/
-  Chart.yaml          # A YAML file containing information about the chart
-  LICENSE             # OPTIONAL: A plain text file containing the license for the chart
-  README.md           # OPTIONAL: A human-readable README file
-  requirements.yaml   # OPTIONAL: A YAML file listing dependencies for the chart
-  values.yaml         # The default configuration values for this chart
-  charts/             # A directory containing any charts upon which this chart depends.
-  templates/          # A directory of templates that, when combined with values,
-                      # will generate valid Kubernetes manifest files.
-  templates/NOTES.txt # OPTIONAL: A plain text file containing short usage notes
+<!doctype html>
+<body>
+<div id="container" style="width: 500px; height: 400px;"></div>
+<script src="https://cdn.anychart.com/releases/v8/js/anychart-base.min.js" type="text/javascript"></script>
+<script>
+    anychart.onDocumentReady(function() {
+        // create a pie chart
+        var chart = anychart.pie([
+            ["Chocolate", 5],
+            ["Rhubarb compote", 2],
+            ["Crêpe Suzette", 2],
+            ["American blueberry", 2],
+            ["Buttermilk", 1]
+        ]);
+        chart.title("Top 5 pancake fillings");
+        // set the container where chart will be drawn
+        chart.container("container");
+        //  draw the chart on the page
+        chart.draw();
+    });
+</script>
+</body>
+</html>
