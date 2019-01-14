@@ -14,6 +14,5 @@
 |  ccache  |    |  bucket  |    |  item  |    |  DATA  |
  ----------      ----------      --------      --------
 
-if cache.Get("somekey") != nil {
-  value = cache.Get("somekey")
-}
+cd structural_sparsity
+addpath(genpath(pwd));
