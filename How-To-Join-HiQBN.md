@@ -11,10 +11,10 @@ Anyone above quotients of 164 (sd 24) in any field is automatically qualified fo
 We currently have 4 membership categories, with different voting rights. They are:
 1. **HiQBN Advisory Council [HAC]** 
 
-   Only available to quotients of 164 and above, 1 in 250. Voting rights of 25 to 1 votes per HAC member
+   Only available to quotients of 164 and above, 1 in 250. Voting rights of 5 to 1 votes per HAC member
 2. **HiQBN Committee Members [HCM]** 
 
-   Quotients of 156 and above, 1 in 100. Voting rights of 10 to 1 votes per HBC member
+   Quotients of 156 and above, 1 in 100. Voting rights of 2 to 1 votes per HBC member
 3. **HiQBN General Members [HGM]**
 
    Quotients of 148 and above, 1 in 50. Voting rights of 1 to 1 vote per HM member
