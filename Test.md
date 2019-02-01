@@ -22,9 +22,11 @@ Our wiki is at :
 https://github.com/hiqbn/hiqbn/wiki/
 Activities Visit https://t.me/hiqbn on telegram every Saturday to discuss the direction of HiQBN
 
-Currently working documents in progress. We are looking for contributors / editors to draft our group's constitution, mission, vision and direction.
+Currently working documents in progress. 
 
-Will also implement a crm for all. @hiqbn.com is available for committee members only. if you would like to volunteer for a role in the committee, currently we need :
+We are looking for contributors / editors to draft our group's constitution, mission, vision and direction.
+
+Will also implement a crm for all. @hiqbn.com is available for committee members only. If you would like to volunteer for a role in the committee, currently we need :
 
 * Editors for Wiki(x2)
 * Webmaster / front end programmer (x2)
