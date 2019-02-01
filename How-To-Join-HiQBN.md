@@ -23,9 +23,10 @@ We currently have 4 membership categories, with different voting rights. They ar
    Open to all. No voting rights.
 
 Acceptable membership requirement includes:
-1. Mensa membership
-2. Mensa IQ test results
-3. GMAT
+1. Mensa membership (for HOM)
+2. Mensa IQ test results (for HGM or higher)
+3. GMAT (for HOM or higher)
+4. SAT (for HOM or higher)
 
 Our membership is US$100 first entry verification and US$30/year thereafter.
 
