@@ -1,3 +1,5 @@
+# This is purely a draft for reference on HiQBN Introduction
+
 **History**
 
 HiQBN was initially founded in April 2016 as a Facebook Group for Mensan. It has since expanded to include other high quotient members not limited to intelligence quotient categories only. The establishment of HiQBN allowed for like minded individuals an environment to grow their respective strengths and to collectively fullfill our purposes for a common shared goal of serving humanity.
