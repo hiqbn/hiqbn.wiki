@@ -28,6 +28,7 @@ Acceptable membership requirement includes:
 3. GMAT (for HOM or higher)
 4. SAT (for HOM or higher)
 
+It's free to join until December 2020.
 Our membership is US$100 first entry verification and US$30/year thereafter.
 
 email admin@hiqbn.com for membership or join https://t.me/hiqbn for discussion
