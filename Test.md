@@ -39,5 +39,5 @@ Our logo is currently being done.
 
 ### Reward For Early Pioneers into our Group :
 
-* Franchise opportunities for country-state globally.
+* Franchise opportunities for country-state globally. (in future)
 * Motivation / inspiration / driver for all high quotient people.
