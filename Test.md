@@ -1,4 +1,5 @@
-# This is purely a draft for reference on HiQBN Introduction
+# Draft reference on HiQBN Introduction
+A work in progress introduction of HiQBN
 
 **History**
 
