@@ -1,5 +1,5 @@
 # Draft reference on HiQBN Introduction
-A work in progress introduction of HiQBN
+**A work in progress introduction of HiQBN, do note it is a draft for reference only.**
 
 **History**
 
@@ -30,11 +30,11 @@ Visit https://t.me/hiqbn on telegram every Saturday to discuss the direction of 
 
 Currently we need :
 
-* Editors for Wiki(x2)
+* Editors for Wiki (x3)
 * Webmaster / front end programmer (x2)
-* Membership Committee Rep (x4)
-* President + Vice-President for "Founders Chapter" (like BNI)
-* Leadership Team members (x6)
+* Membership Committee Rep (x3)
+* President + Vice-President for "Founders' Chapter" (BNI-like)
+* Leadership Team members (x4)
 
 **Todo :**
 
