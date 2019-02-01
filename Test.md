@@ -7,7 +7,8 @@ HiQBN was initially founded in April 2016 as a Facebook Group for Mensan. It has
 
 **Purpose**
 
-To be an enabler for higher quotient growths. To create opportunities to use our collective strengths for the betterment of humanity's progress.
+* To be an enabler for higher quotient growths. 
+* To create opportunities to use our collective strengths for the betterment of humanity's progress.
 
 **Policy**
 
