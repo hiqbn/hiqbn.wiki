@@ -22,13 +22,12 @@ Interested to be a HiQBN Member? Email admin@hiqbn.com or join us on telegram ev
 
 Our wiki is at :
 https://github.com/hiqbn/hiqbn/wiki/
-Activities Visit https://t.me/hiqbn on telegram every Saturday to discuss the direction of HiQBN
 
-Currently working documents in progress. 
+**Activities**
 
-We are looking for contributors / editors to draft our group's constitution, mission, vision and direction.
+Visit https://t.me/hiqbn on telegram every Saturday to discuss the direction of HiQBN
 
-Will also implement a crm for all. @hiqbn.com is available for committee members only. If you would like to volunteer for a role in the committee, currently we need :
+Currently we need :
 
 * Editors for Wiki(x2)
 * Webmaster / front end programmer (x2)
