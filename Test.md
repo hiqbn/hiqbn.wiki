@@ -26,11 +26,11 @@ Currently working documents in progress. We are looking for contributors / edito
 
 Will also implement a crm for all. @hiqbn.com is available for committee members only. if you would like to volunteer for a role in the committee, currently we need :
 
-Editors for Wiki(x2)
-Webmaster / front end programmer (x2)
-Membership Committee Rep (x4)
-President + Vice-President for "Founders Chapter" (like BNI)
-Leadership Team members (x6)
+* Editors for Wiki(x2)
+* Webmaster / front end programmer (x2)
+* Membership Committee Rep (x4)
+* President + Vice-President for "Founders Chapter" (like BNI)
+* Leadership Team members (x6)
 
 **Todo :**
 
