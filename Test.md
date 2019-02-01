@@ -35,7 +35,6 @@ Leadership Team members (x6)
 **Todo :**
 
 Our logo is currently being done.
-CRM
 
 
 ### Reward For Early Pioneers into our Group :
