@@ -1,13 +1,13 @@
 ## Founders' Chapter
-President 
+**President **
 
 Sam W. - Founder of BCZ.com
 
-Vice-President
+**Vice-President**
 
 Cia Lerr
 
-Membership Committee
+**Membership Committee**
 
 Jonathan C. - 
 
