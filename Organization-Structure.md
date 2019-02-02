@@ -1,5 +1,5 @@
 ## Founders' Chapter
-**President **
+**President**
 
 Sam W. - Founder of BCZ.com
 
