@@ -5,6 +5,7 @@
   * [Can HiQBN Help My Community?](https://github.com/hiqbn/hiqbn/wiki/Can-HiQBN-Help-My-Community%3F)
   * [Commitment](https://github.com/hiqbn/hiqbn/wiki/Commitment)
   * [Constitution](https://github.com/hiqbn/hiqbn/wiki/Constitution)
+  * [Organization Structure](https://github.com/hiqbn/hiqbn/wiki/Organization-Structure)
   * [Frequently Asked Questions](https://github.com/hiqbn/hiqbn/wiki/Frequently-Asked-Questions)
   * [Mission & Vision](https://github.com/hiqbn/hiqbn/wiki/Mission-&-Vision)
   * [Our Goal](https://github.com/hiqbn/hiqbn/wiki/Our-Goal)
