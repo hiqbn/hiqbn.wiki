@@ -5,7 +5,7 @@ Sam Wong, BCZ.com Director - an Amazon Web Services solution company providing w
 
 **Vice-President**
 
-Cia Lerr - 
+Cia Lerr - Co-founder for HIQBN
 
 **Membership Committee**
 
