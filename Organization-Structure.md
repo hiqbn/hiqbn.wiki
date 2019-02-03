@@ -1,7 +1,7 @@
 ## Founders' Chapter
 **President**
 
-Sam W. - Founder of BCZ.com, an Amazon Web Services Solution Provider, https://bcz.com/seo
+Sam Wong, BCZ.com Director - an Amazon Web Services solution company providing web development and I.T. services. Handles 250mil hits, blocked 15,000 hackers and spamming attempts in 2018. For more info visit https://bcz.com/seo
 
 **Vice-President**
 
