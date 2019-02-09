@@ -9,7 +9,7 @@ Cia Lerr - Co-founder for HIQBN, in food business supplying healthy sugar replac
 
 **Treasurer**
  
-Prasana Nair - birkeshire.com. Selling kitchen appliances since 2013. Ex oil & gas engineer. Travel a lot, enjoy yoga, bouldering, hiking, swing dance, badminton, piano & live performances. Foodie. Here for business & personal networking.
+Prasana Nair - http://birkeshire.com. Selling kitchen appliances since 2013. Ex oil & gas engineer. Travel a lot, enjoy yoga, bouldering, hiking, swing dance, badminton, piano & live performances. Foodie. Here for business & personal networking.
 
 **Secretary**
 
