@@ -8,9 +8,9 @@ The establishment of HiQBN allowed for like minded individuals an environment to
 
 **Purpose**
 
-To be an enabler for higher quotient growths.
+* To be an enabler for higher quotient growths.
 
-To create opportunities to use our collective strengths for the betterment of humanity's progress.
+* To create opportunities to use our collective strengths for the betterment of humanity's progress.
  
 **Policy**
 
