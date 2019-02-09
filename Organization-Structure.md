@@ -5,7 +5,13 @@ Sam Wong, BCZ.com Director - an Amazon Web Services solution company providing w
 
 **Vice-President**
 
-Cia Lerr - Co-founder for HIQBN
+Cia Lerr - Co-founder for HIQBN, in food business supplying healthy sugar replacement and other quality healthy food products. Company website www.omnimal.com
+
+**Treasurer**
+ 
+Prasana Nair - birkeshire.com. Selling kitchen appliances since 2013. Ex oil & gas engineer. Travel a lot, enjoy yoga, bouldering, hiking, swing dance, badminton, piano & live performances. Foodie. Here for business & personal networking.
+
+**Secretary**
 
 **Membership Committee**
 
