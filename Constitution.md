@@ -23,14 +23,14 @@ Members must solemnly declare they are of good, honest & sound character.
 
 We don't question your credentials unless 2 complaints are raised. Admin, secretarial, P.A. or rep. of VIPs/MNCs are exceptions and exempted from review
 
-Referral members (w/o IQ tests done) are permitted from members above IQ 160 (rarity ~1/30,000)
+Referral members (w/o IQ tests done) are permitted from members above IQ 164 (rarity ~1/250)
 Limited to max of 2 referrals per IQ-160**-&-above member only.
 
 ===
 
 <strong>To Do:</strong>
 Wiki-forum & enewsletter, continually improving the foundation & constitution. (flexible within reasons)
-preview at http://highiqbusinessnetwork.com, under construction
+preview at https://hiqbn.com, under construction
 
 1. Get 98 like-minded pioneers, set committee
 
